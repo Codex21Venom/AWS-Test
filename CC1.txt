@@ -1,0 +1,19 @@
+https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1276001/full
+
+the Children’s Communication Checklist (CCC-1) was devised as a comprehensive tool to detect potential communication barriers and evaluate issues related to pragmatic competence, speech characteristics, social interactions, and interests in children. 
+
+CCC-1 elucidates the interplay between pragmatic impairment and other language development concerns. It serves as a screening tool to distinguish between typically developing children, aged 4–7 years, and those demonstrating pragmatic language impairments within the same age bracket, particularly among autistic children (Volden and Phillips, 2010). CCC-1 employs a 132-point cutoff to differentiate children with Specific Language Impairment (SLI) from those experiencing pragmatic impairment.
+
+Notably, the Pragmatic Composite Score (PCS), as the pragmatic component of the CCC-1, identifies pragmatic deficits in autistic children. PCS is computed by summing five pragmatic subscale scores: (A) inappropriate initiation, (B) coherence, (C) stereotyped conversation, (D) use of context, and (E) rapport (24:883). A lower PCS score denotes more pronounced pragmatic issues in autistic children. PCS has demonstrated efficacy in distinguishing autistic children from those without ASD (Bishop and Baird, 2007; Charman et al., 2007; Deckers et al., 2020). However, Bishop also noted the limitations of CCC-1, such as its excessive emphasis on a single source of the problem and its less satisfactory generalizability to be applied to children with pragmatic impairments across different countries, age groups, and types. To address these limitations, Bishop re-visioned CCC-1 in 2003 to CCC-2, providing quantitative evaluations of children with pragmatic impairments and enabling early screening for additional language assessments. Nonetheless, both the validity of CCC-1 and CCC-2 are primarily restricted within the children in the UK and the US.
+
+Recently, direct motor interventions have gained significant attention in research.
+
+Theory of Mind (ToM), as a branch of cognitive science, investigates mindreading or mentalizing or mentalistic abilities
+
+Firstly, existing research primarily focuses on three facets: assessing and diagnosing pragmatic impairment in autistic children, intervention strategies, and social communication impairments. 
+
+However, there is a lack of comprehensive intervention strategies that holistically enhance the verbal and non-verbal behaviors of autistic children from a pragmatic perspective based on objective data. To address this, event-related potentials (ERPs), functional magnetic resonance imaging (fMRI), and other experimental techniques can be utilized to accurately identify the specific temporal intervals and phase characteristics of the biological responses corresponding to stimuli during pragmatic processing in autistic children
+
+https://link.springer.com/article/10.1186/s13041-025-01269-9
+
+These biomarkers may be grouped together under categories: Behavioral, Eye Gaze, Neuroimaging, Genetic/Genomic, Speech and Language, Motor and Movement, Physiological, Facial Expression, Metabolic/Proteomic, Microbiome.
